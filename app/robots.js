@@ -7,7 +7,7 @@ export default function robots() {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
+        disallow: ["/api/", "/admin/"],
       },
     ],
     sitemap: "https://web-site-solar-acm.vercel.app/sitemap.xml",
