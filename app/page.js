@@ -15,8 +15,8 @@ const copy = {
     segmentKicker: "โซลูชันตามลักษณะการใช้งาน", segmentTitle: "โจทย์ต่างกัน ต้องเริ่มจากข้อมูลที่ต่างกัน", segmentDesc: "เราแยกแนวทางตามพฤติกรรมการใช้ไฟ ขนาดโครงการ และเป้าหมายของแต่ละพื้นที่ เพื่อให้คำแนะนำตรงกับการใช้งานจริง",
     processKicker: "แนวทางการทำงาน", processTitle: "จากข้อมูลเบื้องต้น สู่โครงการที่ทุกฝ่ายเข้าใจตรงกัน",
     productKicker: "ผลิตภัณฑ์และการดูแลระบบ", productTitle: "ดูแลประสิทธิภาพและความปลอดภัยของพื้นที่ใช้งาน", productDesc: "ข้อมูลผลิตภัณฑ์สำหรับงานดูแลแผงโซลาร์และการรับมือเหตุเพลิงระยะเริ่มต้น อ้างอิงเอกสารที่ได้รับจากผู้ผลิตและตัวแทน",
-    portfolioKicker: "ผลงานที่คัดเลือก", portfolioTitle: "โครงการจริงจากหลายพื้นที่ในประเทศไทย", portfolioDesc: "ดูข้อมูลขนาดระบบ จังหวัด และปีดำเนินการ โดยไม่เปิดเผยข้อมูลลูกค้าที่เป็นความลับ",
-    partnersKicker: "Technology ecosystem", partnersTitle: "เลือกเทคโนโลยีจากความเหมาะสมของแต่ละโครงการ",
+    portfolioKicker: "โครงการอ้างอิง", portfolioTitle: "โครงการจริงจากหลายพื้นที่ในประเทศไทย", portfolioDesc: "ดูข้อมูลขนาดระบบ จังหวัด และปีดำเนินการ โดยไม่เปิดเผยข้อมูลลูกค้าที่เป็นความลับ",
+    partnersKicker: "เทคโนโลยีที่ใช้ในโครงการ", partnersTitle: "เลือกเทคโนโลยีจากความเหมาะสมของแต่ละโครงการ",
     ctaTitle: "เริ่มต้นจากบิลค่าไฟหนึ่งใบ", ctaDesc: "ส่งข้อมูลที่มีให้ทีมที่ปรึกษา เราจะช่วยจัดคำถามและวางขั้นตอนถัดไปให้ชัดเจน",
   },
   en: {
@@ -27,7 +27,7 @@ const copy = {
     segmentKicker: "Solutions by use case", segmentTitle: "Different goals require different starting points", segmentDesc: "We shape each approach around load profile, project scale, and site objectives to keep recommendations relevant to actual operations.",
     processKicker: "How we work", processTitle: "From initial information to a project everyone understands",
     productKicker: "Products and operations", productTitle: "Support system performance and site safety", productDesc: "Product information for solar panel care and early-stage fire response, based on documents received from manufacturers and representatives.",
-    portfolioKicker: "Selected portfolio", portfolioTitle: "Real projects across Thailand", portfolioDesc: "Review system capacity, province, and completion year while protecting confidential client information.",
+    portfolioKicker: "Reference projects", portfolioTitle: "Real projects across Thailand", portfolioDesc: "Review system capacity, province, and completion year while protecting confidential client information.",
     partnersKicker: "Technology ecosystem", partnersTitle: "Technology selected for each project's requirements",
     ctaTitle: "Start with one electricity bill", ctaDesc: "Share what you have. Our consultants will help structure the questions and define the next practical step.",
   },
@@ -69,12 +69,28 @@ export default function HomePage() {
         .home-mobile-services{display:none}
         @media(max-width:980px){.home-stage__grid{grid-template-columns:1fr;gap:48px}.home-services{max-width:620px}.home-trust{position:static}.process-grid{grid-template-columns:1fr 1fr}.process-item:nth-child(3){border-left:0}.project-grid{grid-template-columns:1fr 1fr}.project-card:first-child{grid-column:1/-1}}
         @media(max-width:760px){.home-stage{min-height:auto;align-items:flex-end}.home-stage__grid{padding-block:54px 56px;gap:0}.home-stage h1{font-size:2.25rem;line-height:1.35}.home-stage__title-line{display:inline}.home-stage__title-line+.home-stage__title-line::before{content:" "}.home-stage__intro{font-size:.96rem}.home-stage__actions .site-btn{width:100%}.home-stage__image{object-position:62% center}.home-services,.home-trust{display:none}.home-mobile-services{display:block;padding:24px 0;background:var(--green-950);color:white}.home-mobile-services__list{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.home-mobile-services a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:62px;border-bottom:1px solid rgba(255,255,255,.24);color:white;font-size:13px;font-weight:700;text-decoration:none}.home-mobile-services a svg{flex:none;color:var(--lime)}.solution-gallery,.product-feature-grid,.project-grid,.partner-row{grid-template-columns:1fr}.solution-tile{min-height:330px}.process-grid{grid-template-columns:1fr}.process-item,.process-item+.process-item{padding:26px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.18)}.product-feature{min-height:410px}.project-card,.project-card:first-child{min-height:330px;grid-column:auto}.partner-row{grid-template-columns:1fr 1fr}.partner-logo:nth-child(even){border-right:0}.partner-logo:last-child{grid-column:1/-1}}
+        .home-stage { --hero-accent: #c2ef93; }
+        .home-stage h1 { font-size: 3.75rem; line-height: 1.15; }
+        .home-stage__title-line { display: block; text-wrap: balance; }
+        .home-stage__title-line + .home-stage__title-line { color: var(--hero-accent); }
+        .home-stage__title-line + .home-stage__title-line::before { content: none; }
+        .home-stage__intro { font-size: 1.125rem; line-height: 1.75; color: #edf3ef; }
+        .home-service { padding-block: 20px; font-size: 1.125rem; }
+        .home-service svg { color: var(--hero-accent); }
+        @media (min-width: 1300px) {
+          .home-stage h1 { font-size: 4.25rem; }
+          .home-stage__grid { gap: 48px; }
+        }
+        @media (max-width: 760px) {
+          .home-stage h1 { font-size: 2.5rem; line-height: 1.22; }
+          .home-stage__intro { font-size: 1rem; }
+        }
       `}</style>
 
       <section className="home-stage">
         <Image className="home-stage__image" src="/portfolio/project-03.jpg" alt={isTh ? "โครงการโซลาร์รูฟท็อปภาคอุตสาหกรรม" : "Industrial rooftop solar project"} fill priority loading="eager" sizes="100vw" />
         <div className="home-stage__overlay" />
-        <div className="site-container home-stage__grid"><div className="home-stage__copy"><span className="site-kicker site-kicker--light"><Sparkles size={14} />{t.eyebrow}</span><h1>{isTh ? <><span className="home-stage__title-line">วางระบบพลังงานให้<span className="home-stage__title-keep">คุ้มค่า</span></span><span className="home-stage__title-line">จากข้อมูลจริงของคุณ</span></> : t.title}</h1><p className="home-stage__intro">{t.intro}</p><div className="home-stage__actions"><Link href="/quote" className="site-btn site-btn--orange" scroll>{t.primary}<ArrowRight size={17} /></Link><Link href="/portfolio" className="site-btn site-btn--outline" scroll>{t.secondary}</Link></div></div><div className="home-services"><span>{t.services}</span>{segments.map(({ icon: Icon, href, th, en }) => <Link className="home-service" href={href} key={href} scroll><span><Icon size={19}/>{(isTh ? th : en)[0]}</span><ArrowRight size={17}/></Link>)}</div></div>
+        <div className="site-container home-stage__grid"><div className="home-stage__copy"><span className="site-kicker site-kicker--light"><Sparkles size={14} />Solar ACM</span><h1>{isTh ? <><span className="home-stage__title-line">วางระบบพลังงาน</span><span className="home-stage__title-line">ให้<span className="home-stage__title-keep">คุ้มค่า</span></span></> : <><span className="home-stage__title-line">Plan your energy system</span>{" "}<span className="home-stage__title-line">around real data</span></>}</h1><p className="home-stage__intro">{t.intro}</p><div className="home-stage__actions"><Link href="/quote" className="site-btn site-btn--orange" scroll>{t.primary}<ArrowRight size={17} /></Link><Link href="/portfolio" className="site-btn site-btn--outline" scroll>{t.secondary}</Link></div></div><div className="home-services"><span>{t.services}</span>{segments.map(({ icon: Icon, href, th, en }) => <Link className="home-service" href={href} key={href} scroll><span><Icon size={19}/>{(isTh ? th : en)[0]}</span><ArrowRight size={17}/></Link>)}</div></div>
         <div className="home-trust"><div className="site-container home-trust__inner"><strong>Solar ACM Systems Corporation</strong><span className="home-trust__dot"/><span>{isTh ? "ที่ปรึกษาและผู้ประสานโครงการพลังงานสะอาด" : "Clean-energy consultant and project coordinator"}</span></div></div>
       </section>
 
